@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selo Real — Estratégia de Marca 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg: #0C0B09;
+  --surface: #141210;
+  --surface2: #1C1916;
+  --cream: #F2EDE5;
+  --cream-muted: #C8BFB0;
+  --gold: #BFA882;
+  --gold-light: #D4C4A0;
+  --stone: #6B6560;
+  --stone-light: #8C8680;
+  --line: rgba(191, 168, 130, 0.18);
+  --line-soft: rgba(242, 237, 229, 0.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', sans-serif;
+  color: var(--cream);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* PAGE STRUCTURE - WeasyPrint safe */
+.page {
+  width: 210mm;
+  height: 297mm;
+  display: table;
+  page-break-after: always;
+  overflow: hidden;
+  background: var(--bg);
+  position: relative;
+}
+
+.page-inner {
+  display: table-cell;
+  vertical-align: middle;
+  padding: 18mm 16mm;
+}
+
+.page-top {
+  display: table-cell;
+  vertical-align: top;
+  padding: 18mm 16mm;
+}
+
+.page-split {
+  display: table-cell;
+  vertical-align: top;
+  padding: 0;
+}
+
+/* DOT GRID — CSS only, WeasyPrint safe */
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(191, 168, 130, 0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* DECORATIVE LINES — inline blocks, no position absolute */
+.h-line {
+  display: block;
+  height: 1px;
+  background: var(--line);
+  width: 100%;
+  margin: 8mm 0;
+}
+
+.h-line-gold {
+  display: block;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold) 0%, transparent 100%);
+  width: 60mm;
+  margin: 6mm 0;
+}
+
+.h-line-short {
+  display: block;
+  height: 1px;
+  background: var(--line);
+  width: 40mm;
+  margin: 5mm 0;
+}
+
+/* TYPOGRAPHY */
+.label {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 4mm;
+}
+
+.label-stone {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 7pt;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--stone-light);
+  display: block;
+  margin-bottom: 3mm;
+}
+
+.display-huge {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 68pt;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 0.9;
+  color: var(--cream);
+  display: block;
+}
+
+.display-large {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 40pt;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  color: var(--cream);
+}
+
+.display-medium {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 26pt;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: var(--cream);
+}
+
+.display-small {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18pt;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  color: var(--cream);
+}
+
+.tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 12pt;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--cream-muted);
+  max-width: 130mm;
+}
+
+.tagline-gold {
+  font-family: 'Inter', sans-serif;
+  font-size: 12pt;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--gold-light);
+  font-style: italic;
+}
+
+.body-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 9.5pt;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--cream-muted);
+}
+
+.body-text-sm {
+  font-family: 'Inter', sans-serif;
+  font-size: 8.5pt;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--stone-light);
+}
+
+.quote-text {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14pt;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--cream);
+  letter-spacing: -0.01em;
+}
+
+.number-large {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 64pt;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--surface2);
+  line-height: 1;
+}
+
+/* LAYOUT HELPERS */
+.row {
+  display: table;
+  width: 100%;
+}
+
+.col {
+  display: table-cell;
+  vertical-align: top;
+}
+
+.col-half {
+  display: table-cell;
+  vertical-align: top;
+  width: 50%;
+}
+
+.col-third {
+  display: table-cell;
+  vertical-align: top;
+  width: 33.33%;
+}
+
+.spacer-sm { display: block; height: 5mm; }
+.spacer-md { display: block; height: 9mm; }
+.spacer-lg { display: block; height: 14mm; }
+.spacer-xl { display: block; height: 20mm; }
+
+/* PILL TAGS */
+.tag {
+  display: inline-block;
+  border: 1px solid var(--line);
+  padding: 1.5mm 4mm;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--stone-light);
+  margin-right: 2mm;
+  margin-bottom: 2mm;
+}
+
+.tag-gold {
+  display: inline-block;
+  border: 1px solid rgba(191, 168, 130, 0.4);
+  padding: 1.5mm 4mm;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-right: 2mm;
+  margin-bottom: 2mm;
+}
+
+/* ACCENT BLOCKS */
+.accent-bar {
+  display: block;
+  width: 4mm;
+  height: 100%;
+  background: var(--gold);
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.cream-text {
+  color: var(--cream);
+}
+
+.stone-text {
+  color: var(--stone-light);
+}
+
+/* PHASE CARD */
+.phase-block {
+  border-top: 1px solid var(--line);
+  padding-top: 5mm;
+  margin-bottom: 6mm;
+}
+
+/* COUNTER ITEM */
+.counter-item {
+  display: table;
+  width: 100%;
+  margin-bottom: 5mm;
+}
+
+.counter-num {
+  display: table-cell;
+  width: 10mm;
+  vertical-align: top;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 8pt;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+  padding-top: 0.5mm;
+}
+
+.counter-text {
+  display: table-cell;
+  vertical-align: top;
+}
+
+/* VERTICAL DIVIDER */
+.v-divider {
+  display: table-cell;
+  width: 1px;
+  background: var(--line);
+  padding: 0 8mm;
+}
+
+.v-divider-inner {
+  display: block;
+  width: 1px;
+  background: var(--line);
+  height: 100%;
+}
+
+/* SIDE PADDING */
+.pad-r {
+  padding-right: 8mm;
+}
+
+.pad-l {
+  padding-left: 8mm;
+}
+
+/* QUOTE BLOCK */
+.quote-block {
+  border-left: 2px solid var(--gold);
+  padding-left: 6mm;
+  margin: 5mm 0;
+}
+
+/* BOTTOM FOOTER */
+.footer {
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 7pt;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+/* FUNNEL STEP */
+.funnel-step {
+  text-align: center;
+  padding: 3mm 0;
+}
+
+.funnel-arrow {
+  display: block;
+  text-align: center;
+  color: var(--gold);
+  font-size: 14pt;
+  line-height: 1;
+  margin: 1mm 0;
+}
+
+/* MANIFESTO LARGE TEXT */
+.manifesto-line {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22pt;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--cream);
+  display: block;
+  margin-bottom: 2mm;
+}
+
+.manifesto-line-gold {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22pt;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 2mm;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 1 — COVER                              -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page dot-grid">
+  <div class="page-inner">
+
+    <span class="label">Pixel Fluent × Selo Real — 2026</span>
+    <span class="h-line-gold"></span>
+
+    <span class="spacer-lg"></span>
+
+    <span class="display-huge">SELO<br>REAL</span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <p class="tagline">
+      Estratégia de marca, posicionamento e planejamento<br>
+      de crescimento para 2026.
+    </p>
+
+    <span class="spacer-xl"></span>
+    <span class="spacer-xl"></span>
+
+    <div class="quote-block">
+      <p class="quote-text">
+        "Streetwear cristão premium<br>
+        para jovens que carregam propósito<br>
+        <span class="gold-text">sem precisar gritar."</span>
+      </p>
+    </div>
+
+    <span class="spacer-xl"></span>
+    <span class="spacer-xl"></span>
+
+    <div class="row">
+      <div class="col">
+        <span class="label-stone">Documento</span>
+        <span class="body-text cream-text">Estratégia e Planejamento</span>
+      </div>
+      <div class="col">
+        <span class="label-stone">Ano</span>
+        <span class="body-text cream-text">2026</span>
+      </div>
+      <div class="col">
+        <span class="label-stone">Versão</span>
+        <span class="body-text cream-text">01</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 2 — POSICIONAMENTO                     -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page">
+  <div class="page-top">
+
+    <span class="label">Posicionamento</span>
+    <span class="display-medium">O que a<br><span class="gold-text">Selo Real</span> é.</span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-half pad-r">
+        <span class="label-stone">Não somos</span>
+        <span class="spacer-sm"></span>
+
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">Roupa de igreja tradicional</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">"Camiseta evangélica"</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">Fast fashion gospel</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">Produto barato de congresso</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">Cópias de streetwear secular<br>com cruz estampada</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">—</span>
+          <div class="counter-text">
+            <span class="body-text">Estética "igreja jovem 2018"</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="v-divider"><span class="v-divider-inner"></span></div>
+
+      <div class="col-half pad-l">
+        <span class="label-stone">Somos</span>
+        <span class="spacer-sm"></span>
+
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Marca de identidade para jovens cristãos</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Streetwear premium, discreto e emocional</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Fé como cultura, não fantasia religiosa</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Movimento e comunidade, não só loja</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Símbolo de pertencimento e propósito</span>
+          </div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">+</span>
+          <div class="counter-text">
+            <span class="body-text">Referência estética cristã no Brasil</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <span class="spacer-lg"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <span class="label-stone">O grande diferencial</span>
+    <span class="spacer-sm"></span>
+
+    <div class="row">
+      <div class="col-half pad-r">
+        <p class="body-text stone-text">A maioria das marcas cristãs vende:</p>
+        <span class="spacer-sm"></span>
+        <p class="tagline-gold">"olha como sou cristão"</p>
+      </div>
+      <div class="col-half pad-l">
+        <p class="body-text stone-text">A Selo Real precisa vender:</p>
+        <span class="spacer-sm"></span>
+        <p class="tagline-gold">"isso representa quem eu sou."</p>
+      </div>
+    </div>
+
+    <span class="spacer-lg"></span>
+
+    <div class="row">
+      <div class="col">
+        <span class="tag">Marca</span>
+        <span class="tag">Movimento</span>
+        <span class="tag">Comunidade</span>
+        <span class="tag">Símbolo</span>
+        <span class="tag">Identidade</span>
+        <span class="tag-gold">Pertencimento</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 3 — IDENTIDADE VISUAL                  -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page dot-grid">
+  <div class="page-top">
+
+    <span class="label">Identidade Visual</span>
+    <span class="display-medium">Estética e<br><span class="gold-text">Referências.</span></span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-third">
+        <span class="label-stone">Direção estética</span>
+        <span class="spacer-sm"></span>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Minimalismo premium</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Streetwear contemporâneo</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Referências esportivas</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Tons sóbrios e discretos</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Simbologia inteligente</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">·</span>
+          <div class="counter-text"><span class="body-text">Detalhes que comunicam</span></div>
+        </div>
+      </div>
+
+      <div class="col-third" style="padding: 0 6mm;">
+        <span class="label-stone">Evitar</span>
+        <span class="spacer-sm"></span>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Logos enormes</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Versículos gigantes</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Excesso de tipografia</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Estética genérica gospel</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Cores excessivamente saturadas</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num" style="color: var(--stone);">×</span>
+          <div class="counter-text"><span class="body-text">Comunicação religiosa explícita</span></div>
+        </div>
+      </div>
+
+      <div class="col-third">
+        <span class="label-stone">Referências globais</span>
+        <span class="spacer-sm"></span>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">Fear of God</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">Represent</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">Essentials</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">Corteiz</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">YZY / Yeezy</span></div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num gold-text">→</span>
+          <div class="counter-text"><span class="body-text">Acne Studios</span></div>
+        </div>
+      </div>
+    </div>
+
+    <span class="spacer-lg"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <span class="label-stone">Reinterpretação</span>
+    <span class="spacer-sm"></span>
+
+    <p class="tagline">
+      As referências acima são reinterpretadas através de um filtro de
+      <span class="gold-text">fé</span>,
+      <span class="gold-text">reverência</span> e
+      <span class="gold-text">identidade cristã</span> — sem perder a contemporaneidade.
+      O resultado é uma estética que comunica pertencimento
+      sem precisar de nenhuma declaração explícita.
+    </p>
+
+    <span class="spacer-lg"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-third">
+        <span class="label-stone">Princípio 01</span>
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm" style="color: var(--cream-muted);">
+          <strong style="font-weight: 600; color: var(--cream);">Fé vira cultura.</strong><br>
+          Não fantasia religiosa.
+        </p>
+      </div>
+      <div class="col-third" style="padding: 0 4mm;">
+        <span class="label-stone">Princípio 02</span>
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm" style="color: var(--cream-muted);">
+          <strong style="font-weight: 600; color: var(--cream);">Discrição é poder.</strong><br>
+          A peça comunica sem precisar explicar.
+        </p>
+      </div>
+      <div class="col-third">
+        <span class="label-stone">Princípio 03</span>
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm" style="color: var(--cream-muted);">
+          <strong style="font-weight: 600; color: var(--cream);">Identidade antes de religião.</strong><br>
+          O foco é quem você é, não o que você professa.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 4 — ESTRATÉGIA DE CONTEÚDO            -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page">
+  <div class="page-top">
+
+    <span class="label">Estratégia de Conteúdo</span>
+    <span class="display-medium">A Selo Real não posta<br><span class="gold-text">produto. Ela posta visão.</span></span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-half pad-r">
+
+        <div class="phase-block">
+          <span class="label-stone">Linha 01 — Fé + Estética</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text">
+            Conteúdo que quebra paradigmas visuais dentro do universo cristão.
+            Provoca debate, gera compartilhamento e posiciona a marca como
+            referência cultural.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">"Ser cristão não significa se vestir mal." — "Modéstia não é ausência de estilo." — "O que sua roupa comunica?"</p>
+        </div>
+
+        <div class="phase-block">
+          <span class="label-stone">Linha 02 — Lifestyle Cinematográfico</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text">
+            Vídeos que vendem atmosfera, não roupa.
+            Culto, café, rua, treino, madrugada, Bíblia, worship.
+            A peça aparece no contexto da vida real.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm gold-text" style="font-style: italic;">Não vender roupa. Vender atmosfera.</p>
+        </div>
+
+      </div>
+
+      <div class="col-half pad-l">
+
+        <div class="phase-block">
+          <span class="label-stone">Linha 03 — Bastidores Reais</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text">
+            Mostrar a criação: tecido, erros, testes, embalagens, ansiedade, propósito.
+            Marcas pequenas vencem por proximidade.
+            A transparência é o diferencial.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">A pessoa precisa sentir que está construindo junto com a marca.</p>
+        </div>
+
+        <div class="phase-block">
+          <span class="label-stone">Linha 04 — Conteúdo de Identidade</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text">
+            O mais poderoso dos quatro. Cria tribo e senso de pertencimento profundo.
+            Reflexões que o público sente como se fossem suas próprias palavras.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">"Nem todo mundo vai entender sua separação." — "Santidade também pode ter estética."</p>
+        </div>
+
+      </div>
+    </div>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <span class="label-stone">Comunidade antes de produto — O Círculo Selo Real</span>
+    <span class="spacer-sm"></span>
+
+    <div class="row">
+      <div class="col">
+        <span class="tag-gold">Grupo Fechado WhatsApp</span>
+        <span class="tag-gold">Close Friends Instagram</span>
+        <span class="tag">Devocionais curtos</span>
+        <span class="tag">Bastidores</span>
+        <span class="tag">Votações</span>
+        <span class="tag">Previews exclusivos</span>
+        <span class="tag">Naming coletivo</span>
+        <span class="tag">Reflexões</span>
+      </div>
+    </div>
+    <span class="spacer-sm"></span>
+    <p class="body-text-sm">A pessoa precisa sentir: <span class="gold-text" style="font-style: italic;">"eu faço parte disso."</span></p>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 5 — FASES DE CRESCIMENTO              -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page dot-grid">
+  <div class="page-top">
+
+    <span class="label">Estratégia de Crescimento</span>
+    <span class="display-medium">Três fases.<br><span class="gold-text">Uma direção.</span></span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-third">
+        <div class="phase-block">
+          <div class="row">
+            <div class="col" style="width: auto;">
+              <span class="number-large">01</span>
+            </div>
+          </div>
+          <span class="label-stone">0–3 meses</span>
+          <span class="display-small" style="font-size: 13pt; margin: 2mm 0; display: block;">Autoridade<br>Estética</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">
+            Parecer maior do que realmente é.
+            Branding impecável, fotos de alto nível, direção criativa forte, feed coerente,
+            vídeos cinematográficos.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm gold-text" style="font-style: italic;">
+            Se parecer amador, acabou.<br>
+            Hoje estética = confiança.
+          </p>
+          <span class="spacer-sm"></span>
+          <span class="tag-gold">Branding</span>
+          <span class="tag-gold">Estética</span>
+          <span class="tag-gold">Feed</span>
+        </div>
+      </div>
+
+      <div class="col-third" style="padding: 0 5mm;">
+        <div class="phase-block">
+          <div class="row">
+            <div class="col" style="width: auto;">
+              <span class="number-large">02</span>
+            </div>
+          </div>
+          <span class="label-stone">3–6 meses</span>
+          <span class="display-small" style="font-size: 13pt; margin: 2mm 0; display: block;">Comunidade</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">
+            Transformar seguidores em fãs.
+            Grupo fechado, drop limitado, enquetes, naming coletivo,
+            códigos internos, storytelling.
+          </p>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm gold-text" style="font-style: italic;">
+            "Eu descobri isso<br>antes de todo mundo."
+          </p>
+          <span class="spacer-sm"></span>
+          <span class="tag-gold">Pertencimento</span>
+          <span class="tag-gold">Comunidade</span>
+        </div>
+      </div>
+
+      <div class="col-third">
+        <div class="phase-block">
+          <div class="row">
+            <div class="col" style="width: auto;">
+              <span class="number-large">03</span>
+            </div>
+          </div>
+          <span class="label-stone">6–12 meses</span>
+          <span class="display-small" style="font-size: 13pt; margin: 2mm 0; display: block;">Escassez e<br>Drops</span>
+          <span class="spacer-sm"></span>
+          <p class="body-text-sm">
+            Não vender catálogo infinito — isso mata o desejo.
+            Drops limitados, poucas peças, storytelling forte, coleções temáticas com conceito,
+            manifesto e trilha sonora.
+          </p>
+          <span class="spacer-sm"></span>
+          <span class="tag-gold">Limitado</span>
+          <span class="tag-gold">Desejo</span>
+          <span class="tag-gold">Status</span>
+        </div>
+      </div>
+    </div>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <span class="label-stone">Coleções temáticas — conceito de drop</span>
+    <span class="spacer-sm"></span>
+
+    <div class="row">
+      <div class="col">
+        <span class="tag-gold">Separados</span>
+        <span class="tag-gold">Exílio</span>
+        <span class="tag-gold">Filhos da Luz</span>
+        <span class="tag-gold">Santo</span>
+        <span class="tag">Conceito</span>
+        <span class="tag">Manifesto</span>
+        <span class="tag">Trilha Sonora</span>
+        <span class="tag">Estética Própria</span>
+      </div>
+    </div>
+
+    <span class="spacer-sm"></span>
+    <p class="body-text-sm">Cada drop tem sua própria identidade visual, conceito narrativo e experiência de lançamento.</p>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 6 — FUNIL + LANÇAMENTO                -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page">
+  <div class="page-top">
+
+    <span class="label">Aquisição e Lançamento</span>
+    <span class="display-medium">Como transformar<br><span class="gold-text">audiência em desejo.</span></span>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col-half pad-r">
+        <span class="label-stone">Funil ideal — Instagram + TikTok</span>
+        <span class="spacer-sm"></span>
+
+        <div class="funnel-step">
+          <span class="tag-gold">Conteúdo forte gera identificação</span>
+        </div>
+        <span class="funnel-arrow">↓</span>
+        <div class="funnel-step">
+          <span class="tag-gold">Pessoa entra no grupo fechado</span>
+        </div>
+        <span class="funnel-arrow">↓</span>
+        <div class="funnel-step">
+          <span class="tag-gold">Acompanha bastidores e narrativa</span>
+        </div>
+        <span class="funnel-arrow">↓</span>
+        <div class="funnel-step">
+          <span class="tag-gold">Constrói desejo de pertencer</span>
+        </div>
+        <span class="funnel-arrow">↓</span>
+        <div class="funnel-step">
+          <span class="tag-gold">Compra o drop com propósito</span>
+        </div>
+
+        <span class="spacer-md"></span>
+        <p class="body-text-sm">Nunca no formato "compre agora". A compra é consequência natural do pertencimento, não o objetivo declarado.</p>
+      </div>
+
+      <div class="v-divider"><span class="v-divider-inner"></span></div>
+
+      <div class="col-half pad-l">
+        <span class="label-stone">Estrutura de lançamento — 4 semanas</span>
+        <span class="spacer-sm"></span>
+
+        <div class="phase-block">
+          <span class="label-stone">Semana 01 — Provocação</span>
+          <p class="body-text-sm">Frases, estética e conceito. Gerar curiosidade sem revelar nada.</p>
+        </div>
+
+        <div class="phase-block">
+          <span class="label-stone">Semana 02 — Moodboard</span>
+          <p class="body-text-sm">Detalhes, textura, close, simbolismo. Alimentar o imaginário.</p>
+        </div>
+
+        <div class="phase-block">
+          <span class="label-stone">Semana 03 — Revelação parcial</span>
+          <p class="body-text-sm">Mostrar sem entregar. Amplificar o desejo com escassez declarada.</p>
+        </div>
+
+        <div class="phase-block">
+          <span class="label-stone">Semana 04 — Drop limitado</span>
+          <p class="body-text-sm">Lançamento com tempo ou quantidade limitada. Antecipação, desejo, status.</p>
+        </div>
+
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm gold-text" style="font-style: italic;">
+          Nunca lançar peça aleatoriamente.<br>
+          Cada drop é um evento cultural.
+        </p>
+      </div>
+    </div>
+
+    <span class="spacer-md"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <span class="label-stone">Canais principais</span>
+    <span class="spacer-sm"></span>
+    <span class="tag-gold">Instagram</span>
+    <span class="tag-gold">TikTok</span>
+    <span class="tag">WhatsApp Grupo Fechado</span>
+    <span class="tag">Close Friends Stories</span>
+    <span class="tag">Telegram</span>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 7 — MANIFESTO FINAL                    -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page dot-grid">
+  <div class="page-inner">
+
+    <span class="label">Manifesto</span>
+    <span class="h-line-gold"></span>
+    <span class="spacer-md"></span>
+
+    <span class="manifesto-line">Os jovens cristãos estão</span>
+    <span class="manifesto-line gold-text">cansados da estética gospel antiga.</span>
+    <span class="spacer-md"></span>
+    <span class="manifesto-line">Eles buscam identidade.</span>
+    <span class="manifesto-line">Eles buscam pertencimento.</span>
+    <span class="manifesto-line">Eles buscam autenticidade.</span>
+    <span class="spacer-md"></span>
+    <span class="manifesto-line">E quase nenhuma marca está</span>
+    <span class="manifesto-line gold-text">construindo isso direito no Brasil.</span>
+
+    <span class="spacer-xl"></span>
+    <span class="h-line"></span>
+    <span class="spacer-lg"></span>
+
+    <div class="quote-block">
+      <p class="tagline" style="font-size: 11pt; color: var(--cream-muted);">
+        A Selo Real pode ocupar esse espaço muito rápido se
+        parar de agir como loja e começar a agir como
+        <span class="gold-text">movimento</span>.
+        <br><br>
+        Não será a qualidade da roupa ou o versículo estampado
+        que vai diferenciar — será a
+        <span class="gold-text">direção cultural</span>.
+      </p>
+    </div>
+
+    <span class="spacer-xl"></span>
+
+    <div class="row">
+      <div class="col-half">
+        <span class="label-stone">Marca forte</span>
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm">
+          Divide opinião. Algumas pessoas vão achar diferente demais,
+          moderno demais, minimalista demais.
+          <span class="gold-text" style="font-style: italic;">Ótimo.</span>
+        </p>
+      </div>
+      <div class="col-half pad-l">
+        <span class="label-stone">Erro a evitar</span>
+        <span class="spacer-sm"></span>
+        <p class="body-text-sm">
+          Tentar agradar todo público evangélico. Isso destrói uma marca premium.
+          Ser nichada, intensa, estética e autoral é a força.
+        </p>
+      </div>
+    </div>
+
+    <span class="spacer-xl"></span>
+    <span class="h-line"></span>
+    <span class="spacer-md"></span>
+
+    <div class="row">
+      <div class="col">
+        <span class="footer">Selo Real — Estratégia de Marca 2026 — Pixel Fluent Agency</span>
+      </div>
+      <div class="col" style="text-align: right;">
+        <span class="footer">Confidencial</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
